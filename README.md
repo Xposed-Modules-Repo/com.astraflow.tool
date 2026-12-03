@@ -5,7 +5,12 @@
 [下载星流](https://github.com/Xposed-Modules-Repo/com.astraflow.tool/releases/latest) · [版本更新日志](https://github.com/Xposed-Modules-Repo/com.astraflow.tool/releases) · [星河岛演示](https://astraflow.cc/island/)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/com.astraflow.tool/main/assets/star-island-hero.webp" width="680" alt="星河岛显示实时活动的界面">
+  <img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/com.astraflow.tool/main/assets/star-island-capsule.webp" width="680" alt="星河岛主岛灵动宽度歌词与双副岛状态栏避让">
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/com.astraflow.tool/main/assets/star-island-music.webp" width="395" alt="星河岛音乐展开卡片">
+  <img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/com.astraflow.tool/main/assets/star-island-face.webp" width="395" alt="星河岛人脸识别岛默认 Face ID 识别中">
 </p>
 
 **当前正式版 v2.2.9**
@@ -13,15 +18,19 @@
 ## 星河岛
 
 - **星河岛歌词。** 让当前歌词直接显示在胶囊上，可选无感滚动或随歌词变化的灵动宽度。展开卡片可查看歌词、切歌、暂停和调整进度。支持 SuperLyric 和系统歌词（LyricInfo）。
-- **自选应用上岛。** 从应用列表选择要上岛的应用，在胶囊和展开卡片中查看通知。可按应用设置首条通知自动展开，也可在卡片中回复支持快捷回复的消息。
+- **自选应用上岛。** 从应用列表选择要上岛的应用，在胶囊和展开卡片中查看通知。可按应用设置首条通知自动展开，也可在卡片中回复支持快捷回复的消息，或一键复制验证码。
 - **人脸识别岛。** 锁屏进行人脸识别时，星河岛从胶囊展开，播放所选主题和识别结果。应用内可试播「Face ID」「刻环」等主题的成功与失败效果。
 - **常驻星河岛与常驻充电岛。** 自定义常驻胶囊的标题和卡片内容，可显示时间、电量、网速等信息。充电时可常驻显示电量和功率。也可以通过常驻星河天气岛查看天气。
 - **岛的外观与布局。** 为胶囊和卡片分别设置图片、GIF 或视频背景，调整尺寸、圆角、位置、描边与展开动画。多项活动同时进行时可用主岛和副岛分别显示。
 - **内置系统流体云。** ColorOS 15、16、17 的外卖、打车、导航、来电与计时等实时活动可直接显示在星河岛，并在卡片上使用系统提供的操作。
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/com.astraflow.tool/main/assets/wechat-reply.webp" width="395" alt="展开通知卡片，在卡片内回复微信消息">
-  <img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/com.astraflow.tool/main/assets/card-photo-background.webp" width="395" alt="配置展开卡片的相册图片背景">
+  <img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/com.astraflow.tool/main/assets/star-island-sms-code.webp" width="395" alt="星河岛短信验证码展开卡片">
+  <img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/com.astraflow.tool/main/assets/star-island-photo-bg.webp" width="395" alt="配置展开卡片的相册图片背景">
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/com.astraflow.tool/main/assets/star-island-wechat-reply.webp" width="680" alt="展开通知卡片，在卡片内回复微信消息">
 </p>
 
 ## 系统增强
