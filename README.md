@@ -13,7 +13,7 @@
   <img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/com.astraflow.tool/main/assets/star-island-face.webp" width="395" alt="星河岛人脸识别岛默认 Face ID 识别中">
 </p>
 
-**当前正式版 v2.3.1.2**
+**当前正式版 v2.3.1.3**
 
 ## 星河岛
 
