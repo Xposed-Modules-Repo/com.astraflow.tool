@@ -13,7 +13,7 @@
   <img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/com.astraflow.tool/main/assets/star-island-face.webp" width="395" alt="星河岛人脸识别岛默认 Face ID 识别中">
 </p>
 
-**当前正式版 v2.3.1.3**
+**当前正式版 v2.3.1.4**
 
 ## 星河岛
 
@@ -52,7 +52,7 @@
 ## 反馈与社区
 
 - 登录后，在首页进入「售后工单与远程调试」提交工单。 [公开反馈](https://astraflow.cc/feedback)
-- QQ 群 **979221822**。 [酷安 · 穆远星](https://www.coolapk.com/u/28719807)
+- QQ 群 **1002054319**。 [酷安 · 穆远星](https://www.coolapk.com/u/28719807)
 - 为应用接入星河岛。 [星河岛开发者平台](https://astraflow.cc/island/develop-quickstart.html)
 
 Copyright © 2026 穆远星（MuYuanXing）。保留所有权利。
